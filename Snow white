@@ -1,0 +1,186 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Snow White | بكج الأنوثة</title>
+    <link href="https://fonts.googleapis.com/css2?family=Cairo:wght@300;400;700&family=Playfair+Display:ital@0;1&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.css" />
+    
+    <style>
+        :root {
+            --primary-gold: #d4af37;
+            --soft-white: #ffffff;
+            --text-dark: #2d2d2d;
+            --accent-pink: #fdf2f2;
+        }
+
+        body {
+            margin: 0;
+            padding: 0;
+            font-family: 'Cairo', sans-serif;
+            background-color: var(--soft-white);
+            color: var(--text-dark);
+            overflow-x: hidden;
+        }
+
+        header {
+            text-align: center;
+            padding: 40px 20px;
+            background: linear-gradient(to bottom, #f9f9f9, #ffffff);
+        }
+
+        .brand-name {
+            font-family: 'Playfair Display', serif;
+            font-size: 2.5rem;
+            letter-spacing: 2px;
+            color: #1a1a1a;
+            margin: 0;
+            text-transform: uppercase;
+        }
+
+        /* تنسيق قسم المنتج الرئيسي */
+        .hero-section {
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            padding: 20px;
+        }
+
+        /* السلايدر (صور المنتجات الـ 7) */
+        .swiper {
+            width: 100%;
+            max-width: 500px;
+            padding-bottom: 50px;
+        }
+
+        .swiper-slide img {
+            width: 100%;
+            height: auto;
+            border-radius: 20px;
+            /* تأثير ظل ناعم ليظهر الكريم بشكل راقي */
+            filter: drop-shadow(0 10px 15px rgba(0,0,0,0.05));
+        }
+
+        /* محتوى الوصف */
+        .product-info {
+            text-align: center;
+            max-width: 600px;
+            padding: 0 20px;
+        }
+
+        .package-title {
+            font-size: 2rem;
+            color: var(--primary-gold);
+            margin-bottom: 15px;
+            font-weight: 700;
+        }
+
+        .description {
+            line-height: 1.8;
+            font-size: 1.1rem;
+            color: #555;
+            margin-bottom: 30px;
+        }
+
+        /* فقاعة السعر */
+        .price-bubble {
+            background: var(--text-dark);
+            color: white;
+            display: inline-block;
+            padding: 15px 40px;
+            border-radius: 50px;
+            font-size: 1.5rem;
+            font-weight: bold;
+            box-shadow: 0 10px 20px rgba(0,0,0,0.1);
+            margin-bottom: 10px;
+        }
+
+        .shipping-note {
+            color: #e63946;
+            font-weight: bold;
+            font-size: 0.9rem;
+            margin-bottom: 30px;
+            animation: pulse 2s infinite;
+        }
+
+        /* زر الشراء */
+        .buy-now {
+            display: inline-block;
+            background: var(--primary-gold);
+            color: white;
+            text-decoration: none;
+            padding: 20px 60px;
+            border-radius: 12px;
+            font-size: 1.3rem;
+            font-weight: bold;
+            transition: transform 0.3s ease, box-shadow 0.3s ease;
+            margin-bottom: 50px;
+        }
+
+        .buy-now:hover {
+            transform: scale(1.05);
+            box-shadow: 0 15px 30px rgba(212, 175, 55, 0.3);
+        }
+
+        @keyframes pulse {
+            0% { opacity: 1; }
+            50% { opacity: 0.6; }
+            100% { opacity: 1; }
+        }
+
+        /* تحسينات الجوال */
+        @media (max-width: 768px) {
+            .brand-name { font-size: 1.8rem; }
+            .package-title { font-size: 1.6rem; }
+        }
+    </style>
+</head>
+<body>
+
+    <header>
+        <h1 class="brand-name">SNOW WHITE FOR WHITE BODY</h1>
+    </header>
+
+    <main class="hero-section">
+        <div class="swiper mySwiper">
+            <div class="swiper-wrapper">
+                <div class="swiper-slide"><img src="https://via.placeholder.com/500x600/ffffff/d4af37?text=Cream+1" alt="Product 1"></div>
+                <div class="swiper-slide"><img src="https://via.placeholder.com/500x600/ffffff/d4af37?text=Cream+2" alt="Product 2"></div>
+                <div class="swiper-slide"><img src="https://via.placeholder.com/500x600/ffffff/d4af37?text=Cream+3" alt="Product 3"></div>
+                <div class="swiper-slide"><img src="https://via.placeholder.com/500x600/ffffff/d4af37?text=Cream+4" alt="Product 4"></div>
+                <div class="swiper-slide"><img src="https://via.placeholder.com/500x600/ffffff/d4af37?text=Cream+5" alt="Product 5"></div>
+                <div class="swiper-slide"><img src="https://via.placeholder.com/500x600/ffffff/d4af37?text=Cream+6" alt="Product 6"></div>
+                <div class="swiper-slide"><img src="https://via.placeholder.com/500x600/ffffff/d4af37?text=Cream+7" alt="Product 7"></div>
+            </div>
+            <div class="swiper-pagination"></div>
+        </div>
+
+        <div class="product-info">
+            <h2 class="package-title">بكج الأنوثة</h2>
+            <p class="description">
+                بكج العناية الشخصية المتكامل يزيد من ثقتك بنفسك وتم اختباره على أصعب الحالات: الكلف، الأسمرار، التصبغات والحروق الخفيفة، مع مراعاة أصعب أنواع البشرة الحساسة. منتجنا صُمم ليعطيكِ النعومة واللمعان الذي تستحقينه.
+            </p>
+
+            <div class="price-bubble">١٥ دينار</div>
+            <p class="shipping-note">التوصيل مجاني لفترة محدودة</p>
+
+            <a href="https://www.facebook.com/profile.php?id=61584589215216&mibextid=ZbWKwL" class="buy-now">
+                شراء الآن - الدفع عند الاستلام
+            </a>
+        </div>
+    </main>
+
+    <script src="https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.js"></script>
+    <script>
+        var swiper = new Swiper(".mySwiper", {
+            effect: "cards", // تأثير سحب عصري
+            grabCursor: true,
+            pagination: {
+                el: ".swiper-pagination",
+                dynamicBullets: true,
+            },
+        });
+    </script>
+</body>
+</html>
